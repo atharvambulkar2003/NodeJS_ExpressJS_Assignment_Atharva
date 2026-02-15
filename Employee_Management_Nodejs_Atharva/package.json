@@ -1,0 +1,15 @@
+{
+  "name": "employee_management_nodejs_atharva",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Atharv Ambulkar",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "ejs": "^4.0.1"
+  }
+}
